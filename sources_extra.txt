@@ -229,12 +229,11 @@ lines|socks5|https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.t
 
 
 # == SEARCH-3 DISCOVERY (github name/description search, fresh 2026-12-15) ==
-# 404 (repo gone 2026-12-16) lines|auto|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/all.txt
-# 404 (repo gone 2026-12-16) lines|http|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/http.txt
-# 404 (repo gone 2026-12-16) lines|https|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/https.txt
-# 404 (repo gone 2026-12-16) lines|socks4|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/socks4.txt
-# 404 (repo gone 2026-12-16) lines|socks5|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/socks5.txt
-# 404 (repo gone 2026-12-16) lines|auto|https://raw.githubusercontent.com/Tsprnay/Proxy-lists/main/proxies/sorted/all.txt
+lines|auto|https://github-proxy-list.shawty.club/all.txt
+lines|http|https://github-proxy-list.shawty.club/http.txt
+lines|https|https://github-proxy-list.shawty.club/https.txt
+lines|socks4|https://github-proxy-list.shawty.club/socks4.txt
+lines|socks5|https://github-proxy-list.shawty.club/socks5.txt
 lines|http|https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/http.txt
 lines|https|https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/https.txt
 lines|socks4|https://raw.githubusercontent.com/SevenworksDev/proxy-list/main/proxies/socks4.txt
